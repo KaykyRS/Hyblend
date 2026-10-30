@@ -1,53 +1,72 @@
-<img width="1300" height="372" alt="Hyblend cover" src="https://github.com/user-attachments/assets/5e8b8d45-2db6-481b-9bf2-8e449f38b831" />
+![](Hyblend%20Media/Headers/Hyblend02.jpg)
 
-## Hyblend
-Hyblend Toolkit is a plugin for animators to be able to export their animations directly to Hytale.
+# Hyblend
+Hyblend is a set of plugins for modders, focused on animation for the game Hytale. Although its focus is modders, it's still a very useful set for content creators to use to make creations aimed at the Hytale community or others. The limit is your imagination and creativity.
 
-### Installation
-To install it in Blender, it's like any other addon:
+## Hyblend Toolkit
 
-1. Go to Edit -> Preferences -> Add-ons or Get Extensions -> click the arrow in the top right corner -> Install From Disk...
-2. Look for the location where you downloaded the `HyblendToolkit` zip file.
-3. Select `HyblendToolkit` and click `Install From Disk`
+The Hyblend Toolkit is the HUB where information is centralized and where the other addons communicate with each other. It carries the Home menu, where you can access recent projects, quickly import a character model, find Hyblend tutorial videos, and install the addons that are part of the official set.
 
+The goal is for it to eventually become the base that carries the main functions, so other developers can create their own plugins using it as a foundation, making it easier to develop new addons. It's still in a development version, and there's still a lot to improve.
 
-### What does it do?
+## Hyblend Anim
 
-* Import Model: You can import any model directly from .blockymodel files.
-   * Import Textures: When importing a .blockymodel, you can set the path to where the texture is located.
-      * `To copy it easily, go to your file explorer, select your texture, hold shift and right-click, an option called "Copy as path" will show up (win 10)`
-   * Create New Armature: The created model already comes with a basic armature, just the original bones.
-   * Import Attachments: It's also possible to import a model as an attachment of another model.
-      * `First import your base model, then select the option "Import mode: Attach to Existing Armature". Keep in mind that the attachment goes to whichever skeleton is currently selected in the viewport.`
+The addon focused on creating animations for Hytale's general characters.
+For those who want to create animation mods or machinima, this is the main addon you need. Here you can import .blockymodel models, create a rig with IK/FK systems, and import and export animations in Hytale's format. Yes, you can animate any type of creature, from the Player to a T-Rex.
 
-* Import Animation (Experimental): With the model + armature imported into Blender, you can import animations from the models.
-   * `Select the armature and go to "Import Animation", look for the animation of the model that was imported and click "Import Hytale Animation"`
-* Export animation: Easily export animations created inside Blender.
-   * `Select the armature that has the animation, click Export Animations. Select the animations you want to export and click "Export Hytale Animation".`
-   * Mouth animation: For now, this only works with the Player rig I created. Download it from the download options.
-* Auto-Rig (in development): If you have experience with rig creation, there's a `Rig` option, which speeds up the process by adding the MCH/CTRL/IK bones... It's still in development, recommended only for those who understand rigging.
+## Hyblend Character Creator (CC)
 
+If you have trouble finding the pieces to assemble the player character the way you want, the CC was made exactly to speed up that process. You can build the player without having to hunt folder by folder inside Hytale's directories, and additionally, you can import your current skin as assembled in the game.
+
+## Hyblend Prefabs
+
+For those who want to import scenes into Blender and create renders or machinimas, you can import a scene from a prefab created in Hytale.
+
+# Installation and Updating
+
+With the latest updates, there are two ways to install and update your addon.
+
+## Installation
+
+First, you'll need to manually download the "HyblendToolkit" addon, from version 0.9.6 onward.
+
+1. Go to Releases → Look for HyblendToolkit → Assets → `hyblend_toolkit.zip`
+2. Open Blender → Drag in `hyblend_toolkit.zip` → Click "OK"
+
+If you want to install the other addons manually, just follow the same steps above, always looking for the latest version of each one.
+
+## Installation and Updating (Through the Toolkit)
+
+After installing the Hyblend Toolkit, you can install and update the addons from within it.
+
+1. Go to `File → Hyblend Home → Add-ons`
+2. Install: It will install the addon and enable it automatically.
+3. Update: It will update the addon.
+4. Uninstall: Click the `trash can → Remove?` to uninstall the addon.
+5. Up to date: The addon is on the latest version.
 
 ### Requirements
 
-* Blender 4.5 (only tested on version 4.5.12, use on later versions at your own risk.)
+* Blender 5.2 (Recommended)
+* Blender 4.5 (Works, but you'll miss some of the Toolkit's features)
 
+# Credits
 
-### Credits
+## Contributors
+People who are helping with feedback and bug reports...
 
-* @RaoufArts (Twitter): I found this user on reddit, he had made a plugin with the same idea, but never released it. The problem is I tried reaching out and didn't get a response. But the initial idea came from him.
+- SHARK.studio
+- Ratz (@Ratz_3D)
+- Amendil
+- Zur
 
+## Inspirations
 
-## Player RIG
-Additionally, I'm making the Player Character rig I created available. For those who just want to create animations for the player without any headache, I've already prepared a fully functional rig with animations tested inside the game.
+* **@RaoufArts (Twitter)**: I found this user on Reddit. He had made a plugin with the same idea but never released it. The problem is that I tried to reach out and got no response, but the initial idea came from him.
+* **Hychar**: An old addon that was removed. It was for character creation and animation inside Blender. It seemed to be a good addon, though I never got to test it, but it looks like the focus was only on creating animations inside Blender and not exporting them to Hytale.
 
-### What does it have?
+# Open Letter
+To be completely honest with you all, I'm not a developer. I work as a 3D rigger and animator, and for a long time I felt the lack of a Blender addon that would let us create animations for Hytale, but after all that time waiting, nobody had made one. My goal is just to help animators who wanted to have this extra option for creating their animations. So, to develop this addon, AI (Claude) was used, since I wouldn't have been able to do it on my own. I used my rigging and animation experience to create the entire rigging system that's used, and to guide the AI toward the result it ended up with.
+`NOTE: The entire rigging system was made by me inside Blender, and then I ported it to the addon.`
 
-* Bones Collections UI: A UI to reveal and hide bones, and change bone and material properties.
-* IK and FK: Includes a property to switch between IK and FK.
-* Mouth bone: A Viewport panel where you can control which mouth sprite appears. When exported, this data gets saved.
-* Root bones: Has root bones to control groups of bones like Pelvis and Spine.
-
-
-## Open letter
-Being completely honest with you all, I'm not a developer. I work as a 3D rigger and animator, and for a long time I felt the lack of a Blender addon that would let us create animations for Hytale, but after all that time waiting, nobody had made one. My goal is just to help animators who wanted to have this extra option to create their animations. So to develop this addon, AI (Claude) was used, since I wouldn't have been able to make it on my own. I used my rigging and animation experience to guide it toward the result it ended up with. `NOTE: The player rig was made entirely by me from scratch.`
+![](Hyblend%20Media/Headers/Hyblend%20cover.jpg)
