@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "hyblend_toolkit"
+name = "Hyblend Toolkit"
+version = "0.9.8"
+tagline = "Core of the Hyblend add-ons for Hytale (required by all)"
+maintainer = "Trupe Forge"
+website = "https://github.com/KaykyRS/Hyblend"
+copyright = ["2026 Trupe Forge"]
+type = "add-on"
+
+blender_version_min = "4.5.0"
+blender_version_max = "5.2.10"
+
+license = [
+  "SPDX:AGPL-3.0-or-later",
+]
+
+tags = ["Import-Export", "Animation", "User Interface"]
+
+# Arquivos: lê a pasta do Hytale (Assets.zip, arte e fontes do jogo) e os
+# arquivos que o usuário escolhe, e grava em Documentos/Hyblend/ (config
+# compartilhada dos addons Hyblend, caches, presets, templates).
+[permissions]
+files = "Reads Hytale folder and chosen files; saves in Documents/Hyblend"
+network = "Hyblend add-ons, release notes, video list (GitHub, YouTube)"
