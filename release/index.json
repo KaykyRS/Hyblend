@@ -7,14 +7,14 @@
       "id": "hyblend_anim",
       "name": "Hyblend Anim",
       "tagline": "Rig, animate and export Hytale models (needs Hyblend Toolkit)",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "type": "add-on",
       "maintainer": "Trupe Forge",
       "license": [
         "SPDX:AGPL-3.0-or-later"
       ],
       "blender_version_min": "4.5.0",
-      "blender_version_max": "5.2.10",
+      "blender_version_max": "5.3.10",
       "website": "https://github.com/KaykyRS/Hyblend",
       "copyright": [
         "2026 Trupe Forge"
@@ -27,23 +27,23 @@
         "Animation",
         "Rigging"
       ],
-      "archive_url": "./hyblend_anim-0.1.0.zip",
-      "archive_size": 388893,
-      "archive_hash": "sha256:0bb68e114c96095b97e5e7746ee3ccf621c4ee71d3d24b8ff142e9fb969a5eeb"
+      "archive_url": "./hyblend_anim-0.3.0.zip",
+      "archive_size": 437347,
+      "archive_hash": "sha256:dd77be32a0bcbc7036c2dcd413ad7bca1fa4a49cde4b44695acb07f8496336fc"
     },
     {
       "schema_version": "1.0.0",
       "id": "hyblend_character_creator",
       "name": "Hyblend Character Creator",
       "tagline": "[UNDER DEVELOPMENT] Customize Hytale characters in Blender",
-      "version": "0.1.1",
+      "version": "0.3.0",
       "type": "add-on",
       "maintainer": "Trupe Forge",
       "license": [
         "SPDX:AGPL-3.0-or-later"
       ],
       "blender_version_min": "4.5.0",
-      "blender_version_max": "5.2.10",
+      "blender_version_max": "5.3.10",
       "website": "https://github.com/KaykyRS/Hyblend",
       "copyright": [
         "2026 Trupe Forge"
@@ -55,23 +55,50 @@
         "Import-Export",
         "Rigging"
       ],
-      "archive_url": "./hyblend_character_creator-0.1.1.zip",
-      "archive_size": 129079,
-      "archive_hash": "sha256:49b15471866167427a00f4988048ebadde24b6f87ef47c2f94c918d64bc8d62c"
+      "archive_url": "./hyblend_character_creator-0.3.0.zip",
+      "archive_size": 111494,
+      "archive_hash": "sha256:590877a807c3e5e5ffd3f638e8bf107cf95915256115dd8ea5a90d9d21dfa493"
     },
     {
       "schema_version": "1.0.0",
-      "id": "hyblend_prefabs",
-      "name": "Hyblend Prefabs",
-      "tagline": "Import full Hytale Prefabs (world structures) into Blender",
-      "version": "0.1.1",
+      "id": "hyblend_mod_studio",
+      "name": "Hyblend Mod Studio",
+      "tagline": "Create Hytale mods and send your Blender work into them",
+      "version": "0.1.0",
       "type": "add-on",
       "maintainer": "Trupe Forge",
       "license": [
         "SPDX:AGPL-3.0-or-later"
       ],
       "blender_version_min": "4.5.0",
-      "blender_version_max": "5.2.10",
+      "blender_version_max": "5.3.10",
+      "website": "https://github.com/KaykyRS/Hyblend",
+      "copyright": [
+        "2026 Trupe Forge"
+      ],
+      "permissions": {
+        "files": "Reads the Hytale folder; writes into chosen mods and Documents"
+      },
+      "tags": [
+        "Import-Export"
+      ],
+      "archive_url": "./hyblend_mod_studio-0.1.0.zip",
+      "archive_size": 56296,
+      "archive_hash": "sha256:7799dd4d7de9bda7b835c716100ea4b104bcf1650302e64fd3ee90de70c7af8e"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "hyblend_prefabs",
+      "name": "Hyblend Prefabs",
+      "tagline": "Import full Hytale Prefabs (world structures) into Blender",
+      "version": "0.2.0",
+      "type": "add-on",
+      "maintainer": "Trupe Forge",
+      "license": [
+        "SPDX:AGPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.5.0",
+      "blender_version_max": "5.3.10",
       "website": "https://github.com/KaykyRS/Hyblend",
       "copyright": [
         "2026 Trupe Forge"
@@ -82,39 +109,39 @@
       "tags": [
         "Import-Export"
       ],
-      "archive_url": "./hyblend_prefabs-0.1.1.zip",
-      "archive_size": 96087,
-      "archive_hash": "sha256:89a57ea519a1ef5c9caa9c867777223b72fcf5d832943df32dbbce8fa4c370da"
+      "archive_url": "./hyblend_prefabs-0.2.0.zip",
+      "archive_size": 75961,
+      "archive_hash": "sha256:4f14e2e79df01fa9e645adf36bd36f0ef6cebe7b0b360f0d312b8b1234431ea7"
     },
     {
       "schema_version": "1.0.0",
       "id": "hyblend_toolkit",
       "name": "Hyblend Toolkit",
       "tagline": "Core of the Hyblend add-ons for Hytale (required by all)",
-      "version": "0.9.6",
+      "version": "0.9.10",
       "type": "add-on",
       "maintainer": "Trupe Forge",
       "license": [
         "SPDX:AGPL-3.0-or-later"
       ],
       "blender_version_min": "4.5.0",
-      "blender_version_max": "5.2.10",
+      "blender_version_max": "5.3.10",
       "website": "https://github.com/KaykyRS/Hyblend",
       "copyright": [
         "2026 Trupe Forge"
       ],
       "permissions": {
         "files": "Reads Hytale folder and chosen files; saves in Documents/Hyblend",
-        "network": "Hyblend add-ons, release notes, video list (GitHub, YouTube)"
+        "network": "Add-on updates, release notes, videos (GitHub, GitLab, YouTube)"
       },
       "tags": [
         "Import-Export",
         "Animation",
         "User Interface"
       ],
-      "archive_url": "./hyblend_toolkit-0.9.6.zip",
-      "archive_size": 886393,
-      "archive_hash": "sha256:12ef674b7e968c6ac4b1470c6c6da6e0c87e3bf246a047cfadd0c3ba906a0ac8"
+      "archive_url": "./hyblend_toolkit-0.9.10.zip",
+      "archive_size": 972989,
+      "archive_hash": "sha256:69b7e398064579c4509906295665db57623ea18e7a2c59d7d5c37b672b732887"
     }
   ]
 }
